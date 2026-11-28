@@ -1,7 +1,7 @@
 {
   "name": "everything-claude-code",
-  "version": "1.10.0-jynax-lean.1",
-  "description": "ECC fork — pruned to Jynax stack (JS/TS/Python/frontend/AI-ops). Removed ~65 language/vertical skills and 14 unused reviewer/builder agents to reduce session-start overhead.",
+  "version": "1.10.0-jynax-lean.2",
+  "description": "ECC fork, pruned to Jynax use: hooks plus reviewer/builder agents only. lean.1 removed language/vertical packs; lean.2 removes all skills and legacy command shims (never invoked) and restores the Kotlin reviewer and build resolver for FRAMEO.",
   "author": {
     "name": "Affaan Mustafa (upstream)",
     "url": "https://x.com/affaanmustafa"
@@ -35,6 +35,8 @@
     "./agents/gan-generator.md",
     "./agents/gan-planner.md",
     "./agents/harness-optimizer.md",
+    "./agents/kotlin-build-resolver.md",
+    "./agents/kotlin-reviewer.md",
     "./agents/loop-operator.md",
     "./agents/opensource-forker.md",
     "./agents/opensource-packager.md",
@@ -48,6 +50,7 @@
     "./agents/tdd-guide.md",
     "./agents/typescript-reviewer.md"
   ],
-  "skills": ["./skills/"],
-  "commands": ["./commands/"]
+  "skills": [
+    "./skills/"
+  ]
 }
